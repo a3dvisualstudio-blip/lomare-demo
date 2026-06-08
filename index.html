@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lomaré — Residencial de lujo en Lomas del Río, Naucalpan</title>
+  <meta name="description" content="Diez residencias de lujo en Lomas del Río, Naucalpan. Áreas verdes, club deportivo y a minutos de Interlomas, Santa Fe y Polanco. Entrega 2027." />
+  <link rel="stylesheet" href="assets/fonts/sailec.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html" aria-label="Lomaré — inicio">
+        <img class="nav__logo nav__logo--light" src="assets/img/logo-blanco.png" alt="Lomaré" />
+        <img class="nav__logo nav__logo--dark" src="assets/img/logo.png" alt="Lomaré" />
+      </a>
+      <nav class="nav__links">
+        <a href="#desarrollo">El desarrollo</a>
+        <div class="nav__item nav__item--sub">
+          <a href="#edificio" class="nav__toplink" aria-haspopup="true" aria-expanded="false">Residencias<span class="nav__caret" aria-hidden="true"></span></a>
+          <div class="nav__submenu" id="navSubmenu" role="menu" aria-label="Tipologías"></div>
+        </div>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#amenidades">Amenidades</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto" class="nav__drawer-cta">Agenda tu visita</a>
+      </nav>
+      <a href="#contacto" class="btn btn--sm">Agenda tu visita</a>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== HERO (video) ===== -->
+  <section class="hero" id="hero">
+    <img class="hero__bg hero__bg--img" src="assets/img/hero-noche.jpg" alt="Lomaré al anochecer" />
+    <video class="hero__bg" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-noche.jpg">
+      <source src="assets/video/lomare.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__overlay"></div>
+    <div class="hero__inner" data-stagger>
+      <p class="hero__eyebrow">Lomas del Río · Naucalpan</p>
+      <img class="hero__logo" src="assets/img/logo-blanco.png" alt="Lomaré" />
+      <p class="hero__tagline">Diez residencias donde la naturaleza y la ciudad se encuentran.</p>
+      <div class="hero__cta">
+        <a href="#contacto" class="btn btn--accent btn--lg">Agenda tu visita</a>
+        <button type="button" class="btn btn--ghost btn--lg" data-brochure>Descargar brochure</button>
+      </div>
+      <p class="hero__scarce"><span class="scarce scarce--light"><span class="scarce__dot"></span><span data-fill="dispo-hero">Disponibilidad limitada</span></span></p>
+    </div>
+    <div class="hero__meta">
+      <span>10 residencias</span><i></i><span>Lomas del Río</span><i></i><span>Entrega 2027</span>
+    </div>
+    <a class="hero__scroll" href="#desarrollo" aria-label="Bajar"></a>
+  </section>
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Lujo cálido</span><span>Lomas del Río</span><span>Diez residencias</span><span>Áreas verdes</span><span>Entrega 2027</span><span>Naturaleza y ciudad</span>
+    </div>
+  </div>
+
+  <!-- ===== DESARROLLO ===== -->
+  <section class="section clip" id="desarrollo">
+    <span class="watermark watermark--word" data-parallax="0.05">Lomaré</span>
+    <div class="wrap wrap--narrow center r">
+      <p class="kicker">El desarrollo</p>
+      <h2 class="display">Un desarrollo boutique para quien busca algo <em>irrepetible</em></h2>
+      <p class="lead lead--center">
+        Lomaré son <strong>diez residencias de lujo</strong> en el corazón de Lomas del Río. Espacios amplios,
+        acabados de autor y la calma de vivir entre áreas verdes — a minutos de Interlomas, Santa Fe y Polanco.
+        Pocas unidades, por elección: aquí no eres uno más.
+      </p>
+    </div>
+    <div class="wrap">
+      <div class="facts" data-stagger>
+        <div class="fact"><span class="fact__num"><span data-count="10">0</span></span><span class="fact__label">Residencias exclusivas</span></div>
+        <div class="fact"><span class="fact__num"><span data-count="5">0</span></span><span class="fact__label">Tipologías</span></div>
+        <div class="fact"><span class="fact__num"><span data-count="9" data-prefix="$">$9</span><span class="fact__sm"> MDP</span></span><span class="fact__label">Precio desde</span></div>
+        <div class="fact"><span class="fact__num">2027</span><span class="fact__label">Entrega estimada</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EL EDIFICIO / MAPA INTERACTIVO (front-load: el "wow" justo después del hero) ===== -->
+  <section class="section section--alt" id="edificio">
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker">Residencias</p>
+        <h2 class="display">Encuentra tu lugar</h2>
+        <p class="lead lead--center">Diez residencias en un edificio boutique, en cinco tipologías. Pasa el cursor o toca cada una para ubicarla en el edificio, ver su precio y <strong>entrar a conocerla</strong>: renders, recorrido 360° y plan de pagos.</p>
+      </div>
+      <div class="mapa">
+        <div class="mapa__visual r r--scale">
+          <img class="mapa__layer" id="mapaBase" src="assets/img/cortes/completo.jpg" alt="Corte del edificio Lomaré con todas las residencias" />
+          <img class="mapa__layer mapa__layer--top" id="mapaTop" src="" alt="" />
+        </div>
+        <aside class="mapa__panel">
+          <div class="mapa__card" id="mapaCard">
+            <p class="mapa__hint">Selecciona una residencia para ubicarla y ver su información →</p>
+          </div>
+          <div class="mapa__units" id="mapaUnits"></div>
+          <div class="mapa__legend">
+            <span><i class="dot dot--ok"></i> Disponible</span>
+            <span><i class="dot dot--hold"></i> Apartado</span>
+            <span><i class="dot dot--sold"></i> Vendido</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TIPOLOGÍAS (tarjetas) ===== -->
+  <section class="section clip" id="tipologias">
+    <span class="watermark watermark--word" data-parallax="0.05">Vive</span>
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker">Las residencias</p>
+        <h2 class="display">Cinco tipologías, cinco formas de vivir</h2>
+        <p class="lead lead--center">Cada residencia tiene su carácter. Entra a conocerla a detalle: renders, planos, recorrido 360° y tu plan de pagos.</p>
+      </div>
+      <div class="tipo-cards" id="tipoCards" data-stagger></div>
+    </div>
+  </section>
+
+  <!-- ===== COMPARADOR ===== -->
+  <section class="section" id="comparador">
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker">Comparador</p>
+        <h2 class="display">Compáralas lado a lado</h2>
+        <p class="lead lead--center">Las cinco tipologías, frente a frente: metros, recámaras, baños, terraza y precio. Encuentra la tuya de un vistazo.</p>
+      </div>
+      <div class="compare r" id="compareTable"></div>
+      <p class="compare__hint">Desliza para ver todas las tipologías →</p>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN ===== -->
+  <section class="section section--alt" id="ubicacion">
+    <div class="wrap">
+      <div class="split">
+        <div class="split__text r r--left">
+          <p class="kicker">Ubicación</p>
+          <h2 class="display">A minutos de todo.<br/>Lejos del ruido.</h2>
+          <p class="lead">
+            Lomas del Río es de las zonas más estratégicas de Naucalpan: la conectividad de la ciudad
+            con la tranquilidad de un entorno rodeado de naturaleza, sobre el Río Hondo.
+          </p>
+          <ul class="times">
+            <li><span>5 min</span> La Herradura</li>
+            <li><span>10 min</span> Periférico y Tecamachalco</li>
+            <li><span>15 min</span> Interlomas</li>
+            <li><span>20 min</span> Santa Fe</li>
+            <li><span>Cerca</span> Polanco, colegios, plazas y hospitales</li>
+          </ul>
+        </div>
+        <div class="mapbox r r--right">
+          <span class="mapbox__pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Lomas del Río · Naucalpan</span>
+          <iframe title="Ubicación de Lomaré en Lomas del Río, Naucalpan" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="https://www.google.com/maps?q=Lomas%20del%20R%C3%ADo%2C%20Naucalpan%20de%20Ju%C3%A1rez&z=14&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERÍA ===== -->
+  <section class="section" id="galeria">
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker">Galería</p>
+        <h2 class="display">Lomaré, rincón por rincón</h2>
+      </div>
+      <div class="masonry r" data-gallery="galeria">
+        <div class="zoom"><img src="assets/img/tipologias/e-comedor.jpg" alt="Comedor de doble altura" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/ext-parque.jpg" alt="Lomaré desde el parque" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/a-sala.jpg" alt="Sala con doble altura" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/amen-gym.jpg" alt="Gimnasio" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/d-cocina.jpg" alt="Cocina en dos maderas" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/c-sala.jpg" alt="Sala con vista" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/a-terraza.jpg" alt="Terraza-jardín" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/entorno.jpg" alt="Entorno natural" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/b-sala.jpg" alt="Sala-comedor" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/e-sala.jpg" alt="Sala con librero retroiluminado" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/amen-social.jpg" alt="Salón social" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/d-salapa.jpg" alt="Lounge en planta alta" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/a-comedor.jpg" alt="Comedor a doble altura" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/c-comedor.jpg" alt="Comedor con vista" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/b-escaleras.jpg" alt="Escalera flotante de nogal" loading="lazy" /></div>
+        <div class="zoom"><img src="assets/img/tipologias/a-recamara.jpg" alt="Recámara principal" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMENIDADES ===== -->
+  <section class="section section--dark clip" id="amenidades">
+    <img class="watermark watermark--iso" src="assets/img/isotipo-blanco.png" alt="" data-parallax="0.05" />
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker kicker--light">Amenidades</p>
+        <h2 class="display display--light">Tu casa no termina en tu puerta</h2>
+      </div>
+      <div class="amen-band r" data-gallery="amenidades">
+        <div class="zoom"><img class="par" src="assets/img/amen-gym.jpg" alt="Gimnasio" loading="lazy" /></div>
+        <div class="zoom"><img class="par" src="assets/img/amen-social.jpg" alt="Salón social" loading="lazy" /></div>
+      </div>
+      <div class="amen">
+        <div class="amen__col r r--left">
+          <h3>En Lomaré</h3>
+          <ul class="amen__list">
+            <li>Gimnasio equipado</li>
+            <li>Salón de yoga</li>
+            <li>Salón social</li>
+            <li>Lobby de acceso</li>
+          </ul>
+        </div>
+        <div class="amen__col amen__col--feature r r--right">
+          <h3>En el club Lomas del Río</h3>
+          <p class="amen__intro">Como residente tienes acceso a uno de los clubes residenciales más completos de Naucalpan:</p>
+          <ul class="amen__list amen__list--grid">
+            <li>+65,000 m² de áreas verdes</li>
+            <li>6 canchas de pádel</li>
+            <li>Cancha de pickleball</li>
+            <li>Pista de jogging junto al río</li>
+            <li>Ciclopista</li>
+            <li>Parque para mascotas</li>
+            <li>Ludoteca y juegos infantiles</li>
+            <li>Salón de eventos</li>
+            <li>Seguridad privada 24/7</li>
+            <li>Entorno sustentable · Río Hondo</li>
+          </ul>
+        </div>
+      </div>
+      <div class="amen__tour r r--scale">
+        <iframe src="https://kuula.co/share/collection/7MJLJ?logo=0&info=0&fs=1&vr=1&sd=1&thumbs=1" frameborder="0" allow="xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen scrolling="no" loading="lazy" title="Recorrido virtual de amenidades"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ARQUITECTURA (reconstruida: una imagen fuerte + historia de materiales) ===== -->
+  <section class="section section--alt" id="arquitectura">
+    <div class="wrap" data-gallery="arquitectura">
+      <div class="archhero zoom r">
+        <img src="assets/img/ext-parque.jpg" alt="Lomaré desde el parque" loading="lazy" />
+        <span class="archhero__scrim"></span>
+        <div class="archhero__title">
+          <p class="kicker kicker--light">Arquitectura</p>
+          <h2 class="display display--light">Diseño contemporáneo,<br/>materiales nobles</h2>
+        </div>
+      </div>
+      <div class="materiales r">
+        <p class="materiales__intro">Cada residencia está resuelta con una paleta de materiales de autor, pensada para envejecer con elegancia.</p>
+        <ul class="materiales__list">
+          <li><span>Nogal</span>Carpintería y escaleras flotantes</li>
+          <li><span>Mármol negro</span>Muros de sala y cocinas</li>
+          <li><span>Travertino</span>Pisos cálidos de tono claro</li>
+          <li><span>Herrería negra</span>Cancelería y detalles finos</li>
+          <li><span>Ventanales</span>De piso a techo, con vista al cerro</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO (reproductor manual) ===== -->
+  <section class="section section--dark clip" id="video">
+    <img class="watermark watermark--iso" src="assets/img/isotipo-blanco.png" alt="" data-parallax="0.05" />
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker kicker--light">En movimiento</p>
+        <h2 class="display display--light">El recorrido aéreo</h2>
+        <p class="lead lead--center">Mira Lomaré y su entorno desde el aire. Dale play cuando quieras.</p>
+      </div>
+      <div class="videobox r r--scale">
+        <video controls preload="none" poster="assets/img/hero-noche.jpg" playsinline>
+          <source src="assets/video/lomare.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INVERSIÓN ===== -->
+  <section class="section section--alt clip" id="inversion">
+    <span class="watermark watermark--word" data-parallax="0.05">Invierte</span>
+    <div class="wrap wrap--narrow">
+      <div class="section__head center r">
+        <p class="kicker">Tu inversión</p>
+        <h2 class="display">Comprar en preventa es comprar al mejor precio</h2>
+      </div>
+      <div class="invest" data-stagger>
+        <div class="invest__item"><span class="invest__num">01</span><h4>Plusvalía</h4><p>Lomas del Río es una de las zonas de mayor crecimiento y demanda del poniente de la ciudad.</p></div>
+        <div class="invest__item"><span class="invest__num">02</span><h4>Precio de preventa</h4><p>El precio de hoy es el más bajo que tendrá el desarrollo. Avanza la obra, avanza el valor.</p></div>
+        <div class="invest__item"><span class="invest__num">03</span><h4>Entrega 2027</h4><p>Asegura tu residencia hoy y múdate a un hogar terminado, con el club listo para disfrutarse.</p></div>
+        <div class="invest__item"><span class="invest__num">04</span><h4>Esquema accesible</h4><p data-fill="pago">Aparta, paga tu enganche en mensualidades sin intereses durante la obra y el resto contra entrega.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section__head center r">
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2 class="display">Lo que necesitas saber</h2>
+        <p class="lead lead--center">Las dudas más comunes de comprar en preventa, resueltas. ¿Te queda otra? Escríbenos y un asesor te responde.</p>
+      </div>
+      <div class="faq r" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="section section--contact clip" id="contacto">
+    <img class="watermark watermark--iso" src="assets/img/isotipo-blanco.png" alt="" data-parallax="0.05" />
+    <div class="wrap">
+      <div class="section__head r r--left" style="max-width:680px;">
+        <p class="kicker">Agenda tu visita</p>
+        <h2 class="display display--light">Conoce Lomaré en persona</h2>
+        <p class="lead">Déjanos tus datos y un asesor te contacta para un recorrido privado, sin compromiso.</p>
+      </div>
+      <div class="contact2">
+        <aside class="cside r r--left">
+          <div class="advisor">
+            <img class="advisor__photo" id="advisorPhoto" src="" alt="" />
+            <div>
+              <p class="advisor__name" id="advisorName">—</p>
+              <p class="advisor__role" id="advisorRole">—</p>
+              <p class="advisor__status"><i></i><span id="advisorStatus">Disponible</span></p>
+            </div>
+          </div>
+          <div class="trust">
+            <div class="trust__item">
+              <span class="trust__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+              <div><p class="trust__t">Respuesta en 24 horas</p><p class="trust__d">Un asesor especializado te contacta rápido.</p></div>
+            </div>
+            <div class="trust__item">
+              <span class="trust__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <div><p class="trust__t">Sin compromiso</p><p class="trust__d">Solicita información sin ninguna obligación.</p></div>
+            </div>
+            <div class="trust__item">
+              <span class="trust__ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16v11H8l-4 3V5z"/></svg></span>
+              <div><p class="trust__t">Atención personalizada</p><p class="trust__d">Te acompañamos en todo el proceso de compra.</p></div>
+            </div>
+          </div>
+          <div class="cdirect">
+            <p class="cdirect__h">Contacto directo</p>
+            <a id="cTel" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 4h3l2 5-2 1c1 2 2 3 4 4l1-2 5 2v3c0 1-1 2-2 2A15 15 0 013 6c0-1 1-2 2-2z"/></svg> <span id="cTelTxt">—</span></a>
+            <a id="cMail" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> <span id="cMailTxt">—</span></a>
+            <a class="wa-inline" id="waInline" href="#" target="_blank" rel="noopener" style="color:#fff;border-color:rgba(255,255,255,.5);margin-top:.4rem;">o escríbenos directo por WhatsApp →</a>
+          </div>
+          <p><span class="scarce scarce--light"><span class="scarce__dot"></span><span data-fill="dispo-contact">Disponibilidad limitada</span></span></p>
+        </aside>
+
+        <form class="cform r r--right" id="leadForm">
+          <div class="lf">
+            <div class="lf__row">
+              <div class="lf__group"><label class="lf__label" for="lfNombre">Nombre</label><input id="lfNombre" type="text" name="nombre" required placeholder="Tu nombre completo" /></div>
+              <div class="lf__group"><label class="lf__label" for="lfTel">Teléfono</label><input id="lfTel" type="tel" name="telefono" required placeholder="55 0000 0000" /></div>
+            </div>
+            <div class="lf__group"><label class="lf__label" for="lfMail">Email</label><input id="lfMail" type="email" name="email" placeholder="tu@email.com" /></div>
+            <div class="lf__row">
+              <div class="lf__group">
+                <span class="lf__label">Interés principal</span>
+                <div class="pills">
+                  <label class="pill"><input type="radio" name="interes" value="Comprar para vivir" checked /><span>Comprar para vivir</span></label>
+                  <label class="pill"><input type="radio" name="interes" value="Invertir" /><span>Invertir</span></label>
+                  <label class="pill"><input type="radio" name="interes" value="Ambos" /><span>Ambos</span></label>
+                </div>
+              </div>
+              <div class="lf__group"><label class="lf__label" for="formTipo">Tipología de interés</label>
+                <select name="tipologia" id="formTipo"><option value="">Sin preferencia aún</option></select>
+              </div>
+            </div>
+            <div class="lf__group">
+              <span class="lf__label">¿Cómo nos conociste?</span>
+              <div class="pills">
+                <label class="pill"><input type="radio" name="canal" value="Redes sociales" /><span>Redes sociales</span></label>
+                <label class="pill"><input type="radio" name="canal" value="Google" /><span>Google</span></label>
+                <label class="pill"><input type="radio" name="canal" value="Recomendación" /><span>Recomendación</span></label>
+                <label class="pill"><input type="radio" name="canal" value="Espectacular / Publicidad" /><span>Espectacular</span></label>
+                <label class="pill"><input type="radio" name="canal" value="Otro" /><span>Otro</span></label>
+              </div>
+            </div>
+            <div class="lf__group"><label class="lf__label" for="lfMsg">Comentarios</label><textarea id="lfMsg" name="comentarios" placeholder="Cuéntanos qué buscas…"></textarea></div>
+            <button type="submit" class="btn btn--accent btn--full">Solicitar información</button>
+            <p class="lf__note">Al enviar se abre WhatsApp con tu mensaje listo para el asesor.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <span class="watermark watermark--word" style="opacity:.04;color:#fff;">Lomaré</span>
+    <div class="wrap footer__inner">
+      <div>
+        <img class="footer__logo" src="assets/img/logo-blanco.png" alt="Lomaré" />
+        <p>Residencial de lujo · Lomas del Río, Naucalpan, Estado de México</p>
+      </div>
+      <div class="footer__legal">
+        <p>Imágenes ilustrativas. Precios y disponibilidad sujetos a cambio sin previo aviso. Venta en preventa conforme a la normatividad aplicable (PROFECO).</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="waFloat" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zM6.6 20.013c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <!-- ===== BARRA DE ACCIÓN FIJA (solo móvil) ===== -->
+  <div class="mobilebar">
+    <a href="#contacto" class="btn btn--accent">Agenda tu visita</a>
+    <button type="button" class="btn btn--dark" data-brochure>Brochure</button>
+    <a href="#" id="waMobile" class="mobilebar__wa" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zM6.6 20.013c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+  </div>
+
+  <!-- ===== MODAL: DESCARGA DE BROCHURE (captura de lead) ===== -->
+  <div class="modal" id="brochureModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="brochureTitle">
+    <div class="modal__card">
+      <button type="button" class="modal__close" data-modal-close aria-label="Cerrar">✕</button>
+      <div id="brochureFormWrap">
+        <p class="kicker">Brochure Lomaré</p>
+        <h3 class="modal__title" id="brochureTitle">Recibe el brochure completo</h3>
+        <p class="modal__lead">Planos, acabados, amenidades y lista de precios en un solo PDF. Déjanos tus datos y te lo enviamos al instante.</p>
+        <form class="lf" id="brochureForm">
+          <div class="lf__group"><label class="lf__label" for="bNombre">Nombre</label><input id="bNombre" type="text" name="nombre" required placeholder="Tu nombre completo" /></div>
+          <div class="lf__row">
+            <div class="lf__group"><label class="lf__label" for="bTel">Teléfono</label><input id="bTel" type="tel" name="telefono" required placeholder="55 0000 0000" /></div>
+            <div class="lf__group"><label class="lf__label" for="bMail">Email</label><input id="bMail" type="email" name="email" required placeholder="tu@email.com" /></div>
+          </div>
+          <button type="submit" class="btn btn--accent btn--full">Descargar brochure</button>
+          <p class="lf__note">Compartimos tus datos con un asesor para resolver tus dudas. Sin spam.</p>
+        </form>
+      </div>
+      <div id="brochureSuccess" class="modal__ok" hidden>
+        <div class="modal__ok-ic">✓</div>
+        <h3>¡Listo!</h3>
+        <p id="brochureSuccessMsg">Tu descarga comenzará en un momento.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
